@@ -3,7 +3,7 @@
 **Autor:** Marc Balaguer  
 **Assignatura:** 20.444 Cultura Digital  
 **Activitat:** PAC3 — Visionant el futur amb les ulleres de Manovich  
-**Data:** 24 de novembre de 2026  
+**Data:** 12 de desembre de 2026  
 **Llicència del text:** [Creative Commons Reconeixement-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)
 
 Aquest document presenta dos casos recents d’hibridació: la creació d’imatges amb ChatGPT i l’aprenentatge de llengües a Duolingo. Seguint Manovich (2013), no considero híbrid qualsevol producte que reuneixi diversos formats, sinó aquell en què els mitjans comparteixen tècniques i formen una experiència nova.
